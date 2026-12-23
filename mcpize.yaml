@@ -1,0 +1,30 @@
+version: 1
+name: bongoponji-panjika
+runtime: python
+entry: src/server.py
+build:
+  install: pip install -r requirements.txt
+startCommand:
+  type: http
+  command: python3 src/server.py
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0x73cf2b2eb72a243602e9dcda9efec6473e5c1741"
+  asset: usdc
+  tools:
+    - name: get_panjika_for_date
+      price: "0.02"
+      description: Verified Bengali panjika for a date - sunrise tithi, paksha, nakshatra, yoga, karana, sunrise/sunset (Kolkata)
+    - name: convert_to_bengali_date
+      price: "0.01"
+      description: Convert a Gregorian date to Bengali (Bangabda) date
+    - name: get_festival_date
+      price: "0.02"
+      description: Approved West Bengal Bengali festival dates; Ekadashi/Purnima/Amavasya sunrise matches
+    - name: get_upcoming_observances
+      price: "0.02"
+      description: Upcoming festivals and sunrise tithis for the next 1-31 days
+    - name: get_sunrise_sunset
+      price: "0.01"
+      description: Verified Kolkata sunrise and sunset times for a date
