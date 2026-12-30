@@ -1,5 +1,7 @@
 # Bongoponji Panjika — Bengali Calendar Tools (MCP)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-boosad96-bongoponji-mcp-71434ffa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-boosad96-bongoponji-mcp-71434ffa)
+
 5 read-only MCP tools for the Bengali panjika (পঞ্জিকা), pay-per-call in
 USDC on Base via x402. No subscription, no API key for buyers — an agent
 attaches a signed USDC payment and gets the tool result.
