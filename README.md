@@ -41,3 +41,5 @@ curl -X POST localhost:8080/mcp -H 'Content-Type: application/json' \
 3. Server → Payments → enable x402, network Base mainnet, wallet
    `0x73cf2b2eb72a243602e9dcda9efec6473e5c1741`, enter per-tool prices above.
 4. Confirm "Show in marketplace" and publish. No Stripe/KYC needed for x402.
+
+> Building an MCP server or ChatGPT plugin? Free submission checklist: https://gumroad.com/l/rpbygn — full launch kit ($39, from the path that got this plugin approved + published): https://gumroad.com/l/mbfjrb
